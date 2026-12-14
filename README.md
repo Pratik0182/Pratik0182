@@ -7,4 +7,3 @@
 
 
               Thank you!
-[![GitScore for Pratik0182](https://gitscore.live/api/badge/Pratik0182)](https://gitscore.live/Pratik0182)
